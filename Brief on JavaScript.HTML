@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Brief on JavaScript</h1>
+    <p>Click the button to get the current Hour : </p>
+    <button onclick="Hassan()">Click Me</button>
+    <h3 id="t1"></h3>
+    <h3 id="t2"></h3>
+    <h3 id="t3"></h3>
+    <h3 id="t4"></h3>
+    <h3 id="t5"></h3>
+    <script>
+        var a = 34;
+        var b = 56;
+        var c = 34;
+        var d = null;
+        var e;
+        document.getElementById('t1').innerHTML = 'Is a and b eqaul ? ' + (a==b);
+        document.getElementById('t2').innerHTML = 'Is a and c eqaul ? ' + (a == c)
+        document.getElementById('t3').innerHTML = 'The Value of d is : ' + d;
+        document.getElementById('t4').innerHTML = 'The Value of e is : ' + e;
+        function Hassan(){
+            var greet;
+            var time = new Date().getHours();
+            if(time < 10){
+                greet = 'Good Morning';
+            }
+            else if(time < 20){
+                greet = 'Good Afternoon'
+            }
+            else{
+                greet = 'Good Evening';
+            }
+            document.getElementById('t4').innerHTML = "Current Hour is : " + time;
+            document.getElementById('t5').innerHTML = greet;
+        }
+    </script>
+    </script>
+</body>
+</html>
